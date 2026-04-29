@@ -1,0 +1,9 @@
+{
+  "name": "odriscoll-website",
+  "private": true,
+  "description": "Static one-page site for O'Driscoll Consulting",
+  "scripts": {
+    "deploy": "vercel --prod --yes",
+    "deploy:ci": "vercel --prod --yes --token \"$VERCEL_TOKEN\""
+  }
+}
